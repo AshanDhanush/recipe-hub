@@ -1,0 +1,10 @@
+#intro-box{
+    width: 1000px;
+    height: 100%;
+    text-align: center;  
+    align-items: center;
+    position: relative;
+    left: 400px;
+    top:50px;
+    
+}
